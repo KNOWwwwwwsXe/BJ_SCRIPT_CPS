@@ -7,4 +7,4 @@ if body == "" then
   return
 end
 
-RunThread(body, "khyd")
+RunThread(body, "Yo KNOW...")
