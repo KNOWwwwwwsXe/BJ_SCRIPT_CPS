@@ -1,7 +1,7 @@
 local URL = "https://loadscriptknx.loadscriptkn.workers.dev/proxy_cgt"
 
 local res = MakeRequest(URL, "GET")
-local body = (res and res.content) or ""
+local body = (res.content) or ""
 
 if body == "" then
   return
